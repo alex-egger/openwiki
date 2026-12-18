@@ -1,5 +1,15 @@
 # openwiki
 
+## 0.10.1
+
+### Patch Changes
+
+- [#1249](https://github.com/langchain-ai/openwiki/pull/1249) [`956cb06`](https://github.com/langchain-ai/openwiki/commit/956cb069fef44af159a71273451b94df1abb4a27) Thanks [@eugeneliu-86](https://github.com/eugeneliu-86)! - Estimate token usage locally for streamed OpenAI-compatible Chat Completions so offline gateways no longer stall on tokenizer downloads.
+
+- [#1250](https://github.com/langchain-ai/openwiki/pull/1250) [`28df464`](https://github.com/langchain-ai/openwiki/commit/28df46481bb4d9fa6f4bb938d207213f091cf5ec) Thanks [@eugeneliu-86](https://github.com/eugeneliu-86)! - Retry empty page-worker replies up to twice in the same turn before restarting the page, preserving earlier research and edits.
+
+- [#1251](https://github.com/langchain-ai/openwiki/pull/1251) [`9899168`](https://github.com/langchain-ai/openwiki/commit/98991680ce790c50381b0e563f81e6cd66ab1449) Thanks [@eugeneliu-86](https://github.com/eugeneliu-86)! - Retry interrupted OpenAI-compatible Chat Completions streams in repository workers and report a connection or idle timeout error if retries run out.
+
 ## 0.10.0
 
 ### Minor Changes
